@@ -8,9 +8,9 @@ Welcome to the Andromeda Ball wiki pages!
 
 ## Design Materials
 
-<Placeholder Pending the Creation of Resources>
+_Placeholder Pending the Creation of Resources_
 
 ## Engineering Resources
 
-<Placeholder Pending the Creation of Resources>
+_Placeholder Pending the Creation of Resources_
 
