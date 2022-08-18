@@ -6,11 +6,7 @@ Welcome to the Andromeda Ball wiki pages!
 
 [Making Issues and Branches](https://github.com/Gerald-R-M/AndromedaBall-2/wiki/Making-Issues-and-Branches)
 
-## Design Materials
-
-_Placeholder Pending the Creation of Resources_
-
 ## Engineering Resources
 
-_Placeholder Pending the Creation of Resources_
+[Universal Dash Mechanics](https://github.com/Gerald-R-M/AndromedaBall-2/wiki/Universal-Dash-Mechanic)
 
